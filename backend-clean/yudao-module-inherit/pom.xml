@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>cn.iocoder.boot</groupId>
+        <artifactId>yudao</artifactId>
+        <version>${revision}</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>yudao-module-inherit</artifactId>
+    <packaging>jar</packaging>
+
+    <name>${project.artifactId}</name>
+    <description>
+        inherit 妯″潡锛岄潪閬椾骇浼犳壙浜轰笟鍔″煙銆?        璐熻矗锛氫紶鎵夸汉鍩虹淇℃伅銆佽崳瑾?璧勮川銆佷綔鍝併€侀潪閬楅」鐩叧绯汇€佸叧娉ㄣ€?        澶嶇敤搴曞骇锛歴ystem(鐢ㄦ埛/鏉冮檺/RBAC/鍦板尯/瀛楀吀)銆乮nfra(鏂囦欢涓婁紶/OSS)銆乵ember(C 绔細鍛樼敤鎴?銆?        杈圭晫锛氫笉瀹炵幇 IM銆佷笉澶嶅埗鍟嗗搧/鏈嶅姟涓绘暟鎹€佷笉寤虹浜屽鐢ㄦ埛浣撶郴銆?    </description>
+
+    <dependencies>
+        <!-- 搴曞骇妯″潡 -->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-module-system</artifactId>
+            <version>${revision}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-module-infra</artifactId>
+            <version>${revision}</version>
+        </dependency>
+
+        <!-- 璺ㄦā鍧椾富鏁版嵁鍙€氳繃鍏紑 API/DO 鏌ヨ锛屼笉澶嶅埗鍟嗗搧鎴栨湇鍔℃ā鍨?-->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-module-product</artifactId>
+            <version>${revision}</version>
+        </dependency>
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-module-heritage</artifactId>
+            <version>${revision}</version>
+        </dependency>
+        <!-- 涓氬姟缁勪欢 -->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-spring-boot-starter-biz-tenant</artifactId>
+        </dependency>
+
+        <!-- Web 鐩稿叧 -->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-spring-boot-starter-security</artifactId>
+        </dependency>
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+        </dependency>
+
+        <!-- DB 鐩稿叧 -->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-spring-boot-starter-mybatis</artifactId>
+        </dependency>
+
+        <!-- 鍦板尯瑙ｆ瀽 -->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-spring-boot-starter-biz-ip</artifactId>
+        </dependency>
+
+        <!-- Excel 瀵煎嚭 -->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-spring-boot-starter-excel</artifactId>
+        </dependency>
+
+        <!-- 濮撳悕鎷奸煶锛堢敤浜庢嫾闊虫悳绱級 -->
+        <dependency>
+            <groupId>com.belerweb</groupId>
+            <artifactId>pinyin4j</artifactId>
+            <version>2.5.1</version>
+        </dependency>
+
+        <!-- Test 娴嬭瘯鐩稿叧 -->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+</project>
